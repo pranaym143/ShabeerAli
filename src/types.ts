@@ -5,6 +5,13 @@
 
 // Custom types for Dr. Shabeer Ali Cholakkal's Premium Personal Brand Website
 
+import drShabeerProfile from "./assets/images/dr_shabeer_profile.png";
+import luxuryTreatmentRoom from "./assets/images/luxury_treatment_room_1780670623702.png";
+import perfectSmileImg from "./assets/images/perfect_smile_transformation_1780670636987.png";
+import beforeSmileImg from "./assets/images/before_smile_transformation_1780675444457.png";
+import case2AfterSmileImg from "./assets/images/case2_after_smile_1780675472827.png";
+import case2BeforeSmileImg from "./assets/images/case2_before_smile_1780675495439.png";
+
 export interface Treatment {
   id: string;
   title: string;
@@ -47,13 +54,13 @@ export interface FaqItem {
 
 // Global Image Resources mapping to generated premium images
 export const IMAGES = {
-  drShabeerHero: "/src/assets/images/dr_shabeer_profile.png",
-  drShabeerAbout: "/src/assets/images/dr_shabeer_profile.png",
-  luxuryClinicRoom: "/src/assets/images/luxury_treatment_room_1780670623702.png",
-  perfectSmile: "/src/assets/images/perfect_smile_transformation_1780670636987.png",
-  beforeSmile: "/src/assets/images/before_smile_transformation_1780675444457.png",
-  case2AfterSmile: "/src/assets/images/case2_after_smile_1780675472827.png",
-  case2BeforeSmile: "/src/assets/images/case2_before_smile_1780675495439.png"
+  drShabeerHero: drShabeerProfile,
+  drShabeerAbout: drShabeerProfile,
+  luxuryClinicRoom: luxuryTreatmentRoom,
+  perfectSmile: perfectSmileImg,
+  beforeSmile: beforeSmileImg,
+  case2AfterSmile: case2AfterSmileImg,
+  case2BeforeSmile: case2BeforeSmileImg
 };
 
 // Data assets configured for ultra-luxury tier website
